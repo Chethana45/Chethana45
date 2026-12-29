@@ -40,7 +40,7 @@ I'm curious about technology and love turning ideas into projects. I enjoy explo
 
 | 🧩 LeetCode | 🔥 GitHub | 🌱 Current Focus |
 |:---:|:---:|:---:|
-| **460+** | **240+** | **DSA** |
+| **500+** | **240+** | **DSA** |
 | Problems Solved | Contribution streak | Learning |
 
 </div>
